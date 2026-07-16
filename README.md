@@ -1,4 +1,4 @@
-# Enterprise Field Operations Web Application
+# GridOps Enterprise Web Application
 
 A sanitized engineering case study about delivering a cloud-backed web application for operational field workflows. The repository intentionally contains no employer source code, customer data, production configuration, internal URLs, or copied company material.
 
